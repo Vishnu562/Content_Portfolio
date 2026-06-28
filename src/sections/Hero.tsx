@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
-import { ArrowRight, Download, MessageSquare } from 'lucide-react';
+import { ArrowRight, MessageSquare } from 'lucide-react';
 
 export const Hero: React.FC = () => {
   const roles = [
@@ -45,36 +45,36 @@ export const Hero: React.FC = () => {
     return () => clearTimeout(timer);
   }, [currentText, isDeleting, currentRoleIndex]);
 
-  const handleDownloadResume = () => {
-    // Generate a simple simulated CV download
-    const cvText = `ATUL WAGHMARE - RESUME
-Email: atulwaghmare239@gmail.com
-Phone: +91 9579134933
-Location: Pune, Maharashtra, India
+//   const handleDownloadResume = () => {
+//     // Generate a simple simulated CV download
+//     const cvText = `ATUL WAGHMARE - RESUME
+// Email: atulwaghmare239@gmail.com
+// Phone: +91 9579134933
+// Location: Pune, Maharashtra, India
 
-SUMMARY:
-6+ years of experience as a Creative Producer, Content Strategist, Script Writer, Video Host, and Anchor in Digital Media.
+// SUMMARY:
+// 6+ years of experience as a Creative Producer, Content Strategist, Script Writer, Video Host, and Anchor in Digital Media.
 
-EXPERIENCE:
-- Boss Wallah Media: Anchor & Script Writer
-- Sakal Media: Social Media Executive
-- Navi Arthkranti: Content Writer & Anchor
-- Maha Sports: Senior Content Editor / Writer & Publisher
-- Dainik Bombabomb: Senior Content Writer & Publisher
+// EXPERIENCE:
+// - Boss Wallah Media: Anchor & Script Writer
+// - Sakal Media: Social Media Executive
+// - Navi Arthkranti: Content Writer & Anchor
+// - Maha Sports: Senior Content Editor / Writer & Publisher
+// - Dainik Bombabomb: Senior Content Writer & Publisher
 
-EDUCATION:
-- Master of Arts in Mass Communication & Journalism
-- Bachelor of Vocation
-`;
-    const blob = new Blob([cvText], { type: 'text/plain' });
-    const url = URL.createObjectURL(blob);
-    const link = document.createElement('a');
-    link.href = url;
-    link.download = 'Atul_Waghmare_Resume.txt';
-    document.body.appendChild(link);
-    link.click();
-    document.body.removeChild(link);
-  };
+// EDUCATION:
+// - Master of Arts in Mass Communication & Journalism
+// - Bachelor of Vocation
+// `;
+//     const blob = new Blob([cvText], { type: 'text/plain' });
+//     const url = URL.createObjectURL(blob);
+//     const link = document.createElement('a');
+//     link.href = url;
+//     link.download = 'Atul_Waghmare_Resume.txt';
+//     document.body.appendChild(link);
+//     link.click();
+//     document.body.removeChild(link);
+//   };
 
   return (
     <section
